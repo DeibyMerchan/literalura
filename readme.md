@@ -74,6 +74,4 @@ Dependencias agregadas:Spring Data JPA - Postgres Driver - Spring Web
 
 ## 🖼️ Vista previa del proyecto
 
-![Demostración de LiterAlura](https://github.com/LucianaC9/LiterAluraApp/blob/master/LiterAluraApp.gif)
-
 
